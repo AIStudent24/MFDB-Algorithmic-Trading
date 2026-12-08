@@ -1,0 +1,4 @@
+alpaca-py
+numpy
+pandas
+tzdata

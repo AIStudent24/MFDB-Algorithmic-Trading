@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.env
+*.lock
+*.bak
+*.log
+v16_state_*.json
+signal_*.json
+*results.zip
+*_daily.csv
+*_orders.csv
+.ipynb_checkpoints/
